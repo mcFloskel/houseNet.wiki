@@ -1,0 +1,38 @@
+## Methods for increasing the field of view
+A common approach to improve the performance of artificial neural networks is to increase the field of view for each neuron. This is often achieved by using convolutional layers in the network architecture. The field of view of a convolutional neuron is equal to the size of the used kernel, for example 3x3. While the field of view on the input data is always related to its kernel size, the field of view on the source data is extended by appending layers to the network. The increase in the field of view depends on the used method and is explained below.
+
+### Consecutive Convolutions
+![Consecutive Convolutions](https://github.com/mcFloskel/houseNet/blob/master/images/conv_conv.png)
+
+||Field of View|
+|-|-|
+|1st Layer -> Input|3x3|
+|2nd Layer -> 1st Layer|3x3|
+|2nd Layer -> Input|5x5|
+
+### Pooling and Convolution
+![Pooling and Convolution](https://github.com/mcFloskel/houseNet/blob/master/images/pool_conv.png)
+
+||Field of View|
+|-|-|
+|1st Layer -> Input|2x2|
+|2nd Layer -> 1st Layer|3x3|
+|2nd Layer -> Input|6x6|
+
+### Convolution with Stride
+![Convolution with Stride](https://github.com/mcFloskel/houseNet/blob/master/images/stride_conv.png)
+
+||Field of View|
+|-|-|
+|1st Layer -> Input|3x3|
+|2nd Layer -> 1st Layer|3x3|
+|2nd Layer -> Input|7x7|
+
+### Dilated Convolution
+![Dilated Convolution](https://github.com/mcFloskel/houseNet/blob/master/images/dilation_conv.png)
+
+||Field of View|
+|-|-|
+|1st Layer -> Input|5x5|
+|2nd Layer -> 1st Layer|3x3|
+|2nd Layer -> Input|7x7|
