@@ -10,6 +10,8 @@ A common approach to improve the performance of artificial neural networks is to
 |2nd Layer -> 1st Layer|3x3|
 |2nd Layer -> Input|5x5|
 
+Performing two convolutions consecutively results in an increased field of view of the second convolutional layer on the input data. While the second layer has the same kernel size as the first layer, the second convolution is performed on activation maps, where each activation itself resulted from a convolution. Thus the second convolution collects also information from the surrounding data points of the first convolution.
+ 
 ### Pooling and Convolution
 ![Pooling and Convolution](https://github.com/mcFloskel/houseNet/blob/master/images/pool_conv.png)
 
