@@ -26,6 +26,8 @@ One reason for using a pooling layer in neural networks is to decrease the data 
 |-|-|-|-|
 |Field of View|3x3|3x3|7x7|
 
+Another method for decreasing the data resolution for the following layer is to use a convolutional layer with a stride > 1. This means that the filter kernel is not shifted by one point on the input data but by a given number of strides (2 in the above example). In some recent architectures  2x2 pooling layers are replaced by convolutional layers with stride=2 which decreases the data resolution by the same factor. (The reason for this depends one the architecture and the given task). The reason for the increased field of view of a succeeding convolutional layer is the same as for the regular consecutive convolutions but due to the used stride the field of view is increased even further.
+
 ### Dilated Convolution
 ![Dilated Convolution](https://github.com/mcFloskel/houseNet/blob/master/images/dilation_conv.png)
 
