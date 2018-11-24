@@ -4,37 +4,29 @@ A common approach to improve the performance of artificial neural networks is to
 ### Consecutive Convolutions
 ![Consecutive Convolutions](https://github.com/mcFloskel/houseNet/blob/master/images/conv_conv.png)
 
-||Field of View|
-|-|-|
-|1st Layer -> Input|3x3|
-|2nd Layer -> 1st Layer|3x3|
-|2nd Layer -> Input|5x5|
+||1st Layer -> Input|2nd Layer -> 1st Layer|2nd Layer -> Input|
+|-|-|-|-|
+|Field of View|3x3|3x3|5x5|
 
 Performing two convolutions consecutively results in an increased field of view of the second convolutional layer on the input data. While the second layer has the same kernel size as the first layer, the second convolution is performed on activation maps, where each activation itself resulted from a convolution. Thus the second convolution collects also information from the surrounding data points of the first convolution.
  
 ### Pooling and Convolution
 ![Pooling and Convolution](https://github.com/mcFloskel/houseNet/blob/master/images/pool_conv.png)
 
-||Field of View|
-|-|-|
-|1st Layer -> Input|2x2|
-|2nd Layer -> 1st Layer|3x3|
-|2nd Layer -> Input|6x6|
+||1st Layer -> Input|2nd Layer -> 1st Layer|2nd Layer -> Input|
+|-|-|-|-|
+|Field of View|2x2|3x3|6x6|
 
 ### Convolution with Stride
 ![Convolution with Stride](https://github.com/mcFloskel/houseNet/blob/master/images/stride_conv.png)
 
-||Field of View|
-|-|-|
-|1st Layer -> Input|3x3|
-|2nd Layer -> 1st Layer|3x3|
-|2nd Layer -> Input|7x7|
+||1st Layer -> Input|2nd Layer -> 1st Layer|2nd Layer -> Input|
+|-|-|-|-|
+|Field of View|3x3|3x3|7x7|
 
 ### Dilated Convolution
 ![Dilated Convolution](https://github.com/mcFloskel/houseNet/blob/master/images/dilation_conv.png)
 
-||Field of View|
-|-|-|
-|1st Layer -> Input|5x5|
-|2nd Layer -> 1st Layer|3x3|
-|2nd Layer -> Input|7x7|
+||1st Layer -> Input|2nd Layer -> 1st Layer|2nd Layer -> Input|
+|-|-|-|-|
+|Field of View|5x5|3x3|7x7|
