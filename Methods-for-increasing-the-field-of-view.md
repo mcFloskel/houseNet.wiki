@@ -17,6 +17,8 @@ Performing two convolutions consecutively results in an increased field of view 
 |-|-|-|-|
 |Field of View|2x2|3x3|6x6|
 
+One reason for using a pooling layer in neural networks is to decrease the data resolution for following layers, which results in fewer number of weights for the succeeding layer. This allows to use an increased number of filter kernels in the following convolutional layer. However pooling also increases the the field of view for the following convolution due to the aggregation of data points inside the pooling layer.
+
 ### Convolution with Stride
 ![Convolution with Stride](https://github.com/mcFloskel/houseNet/blob/master/images/stride_conv.png)
 
