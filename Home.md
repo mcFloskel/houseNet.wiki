@@ -3,7 +3,9 @@ Welcome to the houseNet wiki!
 This wiki shall help understand dilated convolutions and its effect on semantic segmentation tasks.
 
 ## Theory
+[[Dilated Convolutions]]
 [[Methods for increasing the field of view]]
+[[Effective receptive field]]
 
 ## Related Articles
 
