@@ -24,3 +24,8 @@ There are many different articles which helped me understand the concept of dila
 * Liang-Chieh Chen, George Papandreou, Iasonas Kokkinos, Kevin Murphy, Alan L. Yuille **DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs** ([arXiv](https://arxiv.org/abs/1606.00915))
 
 * Zhengyang Wang, Shuiwang Ji **Smoothed Dilated Convolutions for Improved Dense Prediction** ([arXiv](https://arxiv.org/abs/1808.08931))
+
+* Ryuhei Hamaguchi, Aito Fujita, Keisuke Nemoto, Tomoyuki Imaizumi, Shuhei Hikosaka **Effective Use of Dilated Convolutions for Segmenting Small Object Instances in Remote Sensing Imagery** ([arXiv](https://arxiv.org/abs/1709.00179))
+
+* Wenjie Luo, Yujia Li, Raquel Urtasun, Richard Zemel **Understanding the Effective Receptive Field in
+Deep Convolutional Neural Networks** ([arXiv](https://arxiv.org/abs/1701.04128))
