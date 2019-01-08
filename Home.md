@@ -9,6 +9,10 @@ This wiki shall help understand dilated convolutions and its effect on semantic 
 
 [[Effective receptive field]]
 
+## Evaluation
+
+[[Metrics]]
+
 ## Related Articles
 
 There are many different articles which helped me understand the concept of dilated convolutions (sometimes called atrous convolutions). The list below shows various different approaches of using dilated convolutions (like ASPP) and the effect of dilated kernels (like gridding).
