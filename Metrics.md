@@ -25,3 +25,12 @@
 |AR small| AR for 0 < segment size < 32^2|
 |AR medium| AR for 32^2 < segment size < 96^2|
 |AR large| AR for 96^2 < segment size < ...|
+
+### Data distribution
+
+|Segment size|Count (validation)|% (validation)|Count (training)|% (training)|
+|-|-|-|-|-|
+|Small|6039|38.29|26590|37.00|
+|Medium|9374|59.44|43594|60.66|
+|Large|357|2.26|1687|2.34|
+|All|15770|100|71871|100|
