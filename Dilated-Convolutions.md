@@ -16,7 +16,7 @@ A _l_-dilated convolution is a convolution which dilates the filter _k_ by a fac
   <img src="https://github.com/mcFloskel/houseNet/blob/master/images/eq_dilated_convolution.png" width=300/>
 </p>
 
-The equation shows that the filter weights stay the same but are applied to different elements of the feature map in comparison to a standard convolution. The elements are chosen such the they have free space with a distance of _l_ between them. However if _l=1_, the dilated convolution resembles the standard convolution. The following figure illustrates how a _2_-dilated _3x3_ convolution looks like in a _2D_ space:
+The equation shows that the filter weights stay the same but are applied to different elements of the feature map in comparison to a standard convolution. The elements are chosen such that they have free space with a distance of _l_ between them. However if _l=1_, the dilated convolution resembles the standard convolution. The following figure illustrates how a _2_-dilated _3x3_ convolution looks like in a _2D_ space:
 
 <p align="center">
   <img src="https://github.com/mcFloskel/houseNet/blob/master/images/2_dilated_convolution.png" width=300/>
