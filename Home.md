@@ -9,7 +9,8 @@ This wiki shall help understand dilated convolutions and its effect on semantic 
 
 [[Effective receptive field]]
 
-## Evaluation
+## Analysis
+[[Evaluation]]
 
 [[Metrics]]
 
