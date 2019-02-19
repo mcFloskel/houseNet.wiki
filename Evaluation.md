@@ -18,19 +18,19 @@ All architectures have been adapted for the 150x150x3 images resolution. The num
 All architecture have been trained in the same way. The training duration was 50 epochs with a batch size of 4 and a random shuffle after each epoch. The images were augmented with random horizontal/vertical flips and 90° rotations. The initial random seed for augmentation and shuffling was the same for all architectures so that each network was feed with the same input data.
 
 ## Results
-The evaluation has been done by calculating different metrics and comparing them between network architectures. For this the small validation set without augmentation was used. The following metrics have been calculated: accuracy, mean intersection over union and average recall for different segment sizes.
+The evaluation has been done by calculating different metrics and comparing them between network architectures. For this the small validation set without augmentation was used. The following metrics have been calculated: accuracy, mean intersection over union and average recall for different segment sizes. All scores can be found [here](https://github.com/mcFloskel/houseNet/wiki/Metrics).
 
 ### UNet ([code](https://github.com/mcFloskel/houseNet/blob/master/networks/uNet3.py))
-(Work in progress)
+The UNet architecture has the best performance from all trained architectures. It achieves a MIuU score of 0.87 and an average recall of 0.51 on the validation set. While the average recall for houses of small sizes is only 0.23, it is 0.72 for large houses. This shows that the network architecture has a big field of view and lacks the ability to segment small objects. The effective perceptive field ([link](https://github.com/mcFloskel/houseNet/wiki/Effective-receptive-field)) makes it more clear, because it is bigger than the ERF's of the DNet and RNet architectures.
 
 ### UNet+ASPP ([code](https://github.com/mcFloskel/houseNet/blob/master/networks/uNet_aspp.py))
-(Work in progress)
+Adding an ASPP block to the UNet architecture did not increase the performance in comparison to the standard UNet. Both MIoU with 0.86 and average recall with 0.505 are a little bit lower. This may result from the fact, that only one training session was performed. However the average recall for large segments is only 0.668 which may result from its ERF which is more sparse than the ERF from the UNet.
 
 ### DNet ([code](https://github.com/mcFloskel/houseNet/blob/master/networks/dNet.py))
-(Work in progress)
+The DNet architecture was designed to test if a simple convolutional network with dilated convolution can achieve a good performance in comparison with other architectures for this task. Thus the network does not contain residual block or any skip connections like the UNet. The network achieved the worst MIoU of all trained network with a score of 0.84. However the average recall of 0.49 is slightly better than the recall of the RNet. The DNet has also the worst average recall of large segments: 0.56. Then again it is the only network, which has a higher AR score for medium segments (0.66) than for large segments. This may result from the smaller ERF in comparsion to both UNet approaches.
 
 ### RNet ([code](https://github.com/mcFloskel/houseNet/blob/master/networks/rNet.py))
-(Work in progress)
+The RNet has a MIoU of 0.85 and and average recall of 0.48 which the the lowest score of all trained architectures. Calculating the effective receptive field also showed that this network has the smallest ERF of all networks. The ERF did also not increase significantly during training. However the RNet achieved an average recall of 0.66 for medium sized segments and 0.67 for large segments. This indicates that the network does equally perform for medium and large objects and only performs bad for small segments (like all networks).
 
 ## Conclusion
 (Work in progress)
